@@ -123,7 +123,7 @@ jobs:
     - name: Run test
       uses: reactivecircus/android-emulator-runner@v2
       with:
-        api-level: 24
+        api-level: 21
         arch: x86_64
         target: google_apis
         working-directory: test
