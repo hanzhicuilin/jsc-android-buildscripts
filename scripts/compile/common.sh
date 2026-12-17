@@ -115,6 +115,7 @@ COMMON_LDFLAGS=" \
 -Wl,--exclude-libs,libgcc.a \
 -Wl,--no-undefined \
 -Wl,-z,max-page-size=16384 \
+-fsanitize=address \
 "
 
 COMMON_CFLAGS=" \
@@ -130,9 +131,17 @@ $FRAME_POINTER_FLAG \
 $SWITCH_COMMON_CFLAGS_INTL \
 $CFLAGS_BUILD_TYPE \
 -D__ANDROID_MIN_SDK_VERSION__=${ANDROID_API} \
+-fsanitize=address \
+-fno-omit-frame-pointer \
+-fno-optimize-sibling-calls \
+-g \
 "
 
 COMMON_CXXFLAGS=" \
+-fsanitize=address \
+-fno-omit-frame-pointer \
+-fno-optimize-sibling-calls \
+-g \
 "
 
 ICU_CFLAGS="$COMMON_CFLAGS $PLATFORM_CFLAGS $ICU_CFLAGS_BUILD_TYPE"
