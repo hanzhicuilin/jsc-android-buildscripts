@@ -27,7 +27,7 @@
   },
   "config": {
     "webkitGTK": "2.26.4",
-    "chromiumICUCommit": "64e5d7d43a1ff205e3787ab6150bbc1a1837332b"
+    "chromiumICUCommit": "669cb5688982bb7ceabaef6b04606c8563f33660"
   },
   "devDependencies": {
     "commander": "^12.1.0",
